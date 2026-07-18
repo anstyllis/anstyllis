@@ -1,4 +1,4 @@
-# Hi, I'm Anastasiia 👋
+# Hi, I'm Anastassiya 👋
 
 Engineering student at **Beijing Institute of Technology** interested in the intersection of engineering and medicine.
 
